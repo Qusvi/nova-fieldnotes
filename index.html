@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#F2EBDD">
+    <meta
+      name="description"
+      content="fieldnotes. is a travel discovery and personal journaling concept for people who love finding places and remembering the moments along the way."
+    >
+    <title>fieldnotes. — Discover places. Collect moments.</title>
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="wordmark" href="#discover" aria-label="fieldnotes. home">
+          fieldnotes<span aria-hidden="true">.</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Open navigation"
+          aria-controls="primary-navigation"
+          aria-expanded="false"
+          data-menu-toggle
+        >
+          <span class="menu-icon" aria-hidden="true">
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+
+        <nav
+          class="site-navigation"
+          id="primary-navigation"
+          aria-label="Main navigation"
+        >
+          <ul>
+            <li><a href="#discover" aria-current="page">Discover</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#journal">Journal</a></li>
+            <li>
+              <a href="#profile">
+                Profile <span class="nav-status">Coming soon</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero" id="discover" aria-labelledby="hero-heading">
+        <div class="hero__image" aria-hidden="true">
+          <img
+            src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&amp;fit=crop&amp;w=2200&amp;q=85"
+            alt=""
+            fetchpriority="high"
+          >
+        </div>
+        <div class="hero__content container">
+          <p class="eyebrow hero__eyebrow">A travel discovery &amp; journal concept</p>
+          <h1 id="hero-heading">
+            Discover places.<br>
+            Collect moments.<br>
+            <em>Tell your story.</em>
+          </h1>
+          <p class="hero__description">
+            A quieter way to find somewhere new, and a thoughtful space for the
+            details you want to remember.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--paper" href="#destinations">
+              Explore destinations
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="text-link text-link--light" href="#journal">
+              Meet the journal
+              <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+          <p class="hero__footnote">An original concept by NOVA Digital Studio</p>
+        </div>
+        <span class="hero__index" aria-hidden="true">01 / 04</span>
+      </section>
+
+      <section
+        class="section destinations"
+        id="destinations"
+        aria-labelledby="destinations-heading"
+      >
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Go somewhere new</p>
+              <h2 id="destinations-heading">Places with a pull.</h2>
+            </div>
+            <p class="section-heading__note">
+              A few sample destinations to spark the next daydream.
+            </p>
+          </div>
+
+          <div class="destination-grid">
+            <article class="destination-card">
+              <div class="destination-card__image">
+                <img
+                  src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+                  srcset="
+                    https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&amp;fit=crop&amp;w=640&amp;q=80 640w,
+                    https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&amp;fit=crop&amp;w=900&amp;q=80 900w
+                  "
+                  sizes="(max-width: 42rem) 90vw, (max-width: 62rem) 45vw, 30vw"
+                  alt="Sample photograph of a dramatic mountain peak beneath a star-filled sky"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <span class="sample-label">Sample destination</span>
+              </div>
+              <div class="destination-card__details">
+                <div>
+                  <h3>The Dolomites</h3>
+                  <p>Italy</p>
+                </div>
+                <span class="destination-card__number" aria-hidden="true">01</span>
+              </div>
+            </article>
+
+            <article class="destination-card">
+              <div class="destination-card__image">
+                <img
+                  src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+                  srcset="
+                    https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&amp;fit=crop&amp;w=640&amp;q=80 640w,
+                    https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&amp;fit=crop&amp;w=900&amp;q=80 900w
+                  "
+                  sizes="(max-width: 42rem) 90vw, (max-width: 62rem) 45vw, 30vw"
+                  alt="Sample photograph of a traditional Kyoto street framed by wooden buildings"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <span class="sample-label">Sample destination</span>
+              </div>
+              <div class="destination-card__details">
+                <div>
+                  <h3>Kyoto</h3>
+                  <p>Japan</p>
+                </div>
+                <span class="destination-card__number" aria-hidden="true">02</span>
+              </div>
+            </article>
+
+            <article class="destination-card">
+              <div class="destination-card__image">
+                <img
+                  src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+                  srcset="
+                    https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&amp;fit=crop&amp;w=640&amp;q=80 640w,
+                    https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&amp;fit=crop&amp;w=900&amp;q=80 900w
+                  "
+                  sizes="(max-width: 42rem) 90vw, (max-width: 62rem) 45vw, 30vw"
+                  alt="Sample photograph of a mountain lake surrounded by green slopes"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <span class="sample-label">Sample destination</span>
+              </div>
+              <div class="destination-card__details">
+                <div>
+                  <h3>Lofoten Islands</h3>
+                  <p>Norway</p>
+                </div>
+                <span class="destination-card__number" aria-hidden="true">03</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="journal" id="journal" aria-labelledby="journal-heading">
+        <div class="journal-intro">
+          <div class="container journal-intro__inner">
+            <div>
+              <p class="eyebrow">The art of noticing</p>
+              <h2 id="journal-heading">Keep the feeling, not just the itinerary.</h2>
+            </div>
+            <p>
+              The fieldnotes. journal is a concept for collecting the small
+              details that make a trip yours: a winding street, a long lunch,
+              the light just before evening. Journaling and saving features are
+              not functional in this homepage concept.
+            </p>
+          </div>
+        </div>
+
+        <div class="container journal-stories">
+          <div class="section-heading section-heading--compact">
+            <div>
+              <p class="eyebrow">From the imagined journal</p>
+              <h2>Stories to wander through.</h2>
+            </div>
+            <p class="section-heading__note">
+              Original sample stories created for this concept.
+            </p>
+          </div>
+
+          <div class="story-grid">
+            <article class="story-card">
+              <div class="story-card__image">
+                <img
+                  src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+                  alt="Sample photograph of a still alpine lake reflecting a mountain range"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <span class="sample-label">Sample story</span>
+              </div>
+              <div class="story-card__copy">
+                <p class="eyebrow">Dolomites · A slower day</p>
+                <h3>Taking the long way back</h3>
+                <p>
+                  A fictional fieldnote about an unhurried walk, a changing
+                  sky, and leaving room for the unexpected.
+                </p>
+              </div>
+            </article>
+
+            <article class="story-card">
+              <div class="story-card__image">
+                <img
+                  src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+                  alt="Sample photograph of a sunlit landscape stretching toward the horizon"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <span class="sample-label">Sample story</span>
+              </div>
+              <div class="story-card__copy">
+                <p class="eyebrow">Kyoto · Between plans</p>
+                <h3>An afternoon with no map</h3>
+                <p>
+                  A fictional journal entry about wandering side streets and
+                  finding a little more time than expected.
+                </p>
+              </div>
+            </article>
+
+            <article class="story-card">
+              <div class="story-card__image">
+                <img
+                  src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+                  alt="Sample photograph of waves rolling toward a quiet coastline"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <span class="sample-label">Sample story</span>
+              </div>
+              <div class="story-card__copy">
+                <p class="eyebrow">Lofoten · Last light</p>
+                <h3>When the day turns gold</h3>
+                <p>
+                  A fictional fieldnote about salt air, soft evening light, and
+                  a moment worth holding onto.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="profile-note"
+        id="profile"
+        aria-labelledby="profile-heading"
+      >
+        <div class="container profile-note__inner">
+          <p class="eyebrow">A personal space, someday</p>
+          <h2 id="profile-heading">Your journeys, gathered in one place.</h2>
+          <p>
+            Profiles, saved destinations, and personal journals are ideas for
+            the future. They are not available in this concept yet.
+          </p>
+          <span class="coming-soon">Profile · Coming soon</span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__main">
+        <div class="site-footer__brand">
+          <a class="wordmark wordmark--footer" href="#discover" aria-label="fieldnotes. home">
+            fieldnotes<span aria-hidden="true">.</span>
+          </a>
+          <p>Discover places. Collect moments. Tell your story.</p>
+        </div>
+
+        <nav class="footer-navigation" aria-label="Footer navigation">
+          <a href="#discover">Discover</a>
+          <a href="#destinations">Destinations</a>
+          <a href="#journal">Journal</a>
+          <a href="#profile">Profile <span>Coming soon</span></a>
+        </nav>
+      </div>
+      <div class="container site-footer__bottom">
+        <p>A fictional travel concept by NOVA Digital Studio.</p>
+        <a href="#discover">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+  </body>
+</html>
